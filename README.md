@@ -9,6 +9,8 @@ You can click the Preview link to take a look at your changes.
 --->
 <p align = "center" width = "700" > <img width = "800" src = "https://badge.mediaplus.ma/binary/eelhafia"/></p>
 
+[![eelhafia's 42 stats](https://42cv.dev/api/badge/cmwlam2qn00060kpbpdhv9ho3/stats?cursusId=21&coalitionId=rose)](https://42cv.dev/eelhafia)
+
 <h3 align="center">Full Stack Web Developer | Flutter Mobile Developer </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=essadike-elhafiane&label=Profile%20views&color=0e75b6&style=flat" alt="essadike-elhafiane" /> </p>
