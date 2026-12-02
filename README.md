@@ -1,20 +1,24 @@
 
 
-<h2 align = "center"> - 👋 Hi, I’m @essadike </h2>
-<br>
+<h3 align = "center"> - 👋 Hi, I’m @essadike </h3>
+
+<!-- <br> -->
 
 <!---
 essadike/essadike is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-<p align = "center" width = "700" > <img width = "800" src = "https://badge.mediaplus.ma/binary/eelhafia"/></p>
-<!---
+<!-- <p align = "center" width = "700" > <img width = "800" src = "https://badge.mediaplus.ma/binary/eelhafia"/></p> -->
+
+
+
+
+<h2 align="center">Full Stack Web Developer | Mobile Developer </h2>
+<br>
+
 [![eelhafia's 42 stats](https://42cv.dev/api/badge/cmwlam2qn00060kpbpdhv9ho3/stats?cursusId=21&coalitionId=rose)](https://42cv.dev/eelhafia)
---->
 
-<h3 align="center">Full Stack Web Developer | Mobile Developer </h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=essadike-elhafiane&label=Profile%20views&color=0e75b6&style=flat" alt="essadike-elhafiane" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=essadike-elhafiane&label=Profile%20views&color=0e75b6&style=flat" alt="essadike-elhafiane" /> </p> 
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=essadike-elhafiane" alt="essadike-elhafiane" /></a> </p>
 
@@ -23,8 +27,8 @@ You can click the Preview link to take a look at your changes.
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/essadike1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="essadike1" height="30" width="40" /></a>
-<a href="https://fb.com/saddik.elhafiane" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="essadike elhafiane" height="30" width="40" /></a>
-<a href="https://instagram.com/essadike_elhafiane" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="essadike_elhafiane" height="30" width="40" /></a>
+<!-- <a href="https://fb.com/saddik.elhafiane" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="essadike elhafiane" height="30" width="40" /></a> -->
+<!-- <a href="https://instagram.com/essadike_elhafiane" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="essadike_elhafiane" height="30" width="40" /></a> -->
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
